@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    container_name: charging_station_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: charging_station_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - charging_station_db_data:/var/lib/postgresql/data
+      - ./server/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+
+volumes:
+  charging_station_db_data:
