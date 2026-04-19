@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Charging Station Management App
 
 A full-stack EV charging station management system built with React, Vite, TypeScript, Tailwind CSS, Redux Toolkit, Node.js, Express, and PostgreSQL.
@@ -174,3 +175,7 @@ Base URL: `http://localhost:5000/api`
 6. Filter by status.
 7. Navigate between pages.
 8. Trigger validation errors in the form.
+=======
+# charging-station-app
+EV Charging Station Management App using React, Node.js and PostgreSQL
+>>>>>>> f800ca6f7e6fba99c8c861bb22eb4564398b8593
